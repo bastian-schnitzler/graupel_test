@@ -1,6 +1,6 @@
 # Vorschau der Website (web/S6)
 
-Statische Vorschau des aktuellen Stands von WEB-S6 (REQ-439, DEC-034), Version 0.5.1, gebaut aus 6bee6695.
+Statische Vorschau des aktuellen Stands von WEB-S6 (REQ-439, DEC-034), Version 0.5.1, gebaut aus 197af89f.
 Erzeugt mit `pnpm preview:build` (`apps/web/scripts/build-preview.mjs`); nicht von Hand ändern.
 
 **Öffnen:** `index.html` in diesem Ordner über einen beliebigen statischen Webserver, z. B. im Review-Bereich der
